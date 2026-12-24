@@ -93,7 +93,7 @@ v2bx uninstall             # Gỡ cài đặt hoàn toàn V2bX
    ```bash
    v2bx cert import
    ```
-   *(Hoặc nhập nhanh từ 2 tệp đã upload lên VPS: `v2bx cert import --name jp.vpn5g.online --cert /root/jp.vpn5g.online.crt --key /root/jp.vpn5g.online.key`)*
+ 
 2. Chạy chế độ tạo nhanh cặp đôi **VMess + Trojan 443** (chỉ cần nhập `ApiHost` và `ApiKey` **1 lần**, nhập NodeID của VMess, nhập NodeID của Trojan, rồi bấm số `1` chọn chứng chỉ trong kho):
    ```bash
    v2bx init --pair
