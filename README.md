@@ -1,4 +1,4 @@
-# V2bX (Bản Việt Hoá)
+# V2bX (Bản Việt Hoá) Dành Riêng Cho VPN5G.ONLINE
 
 Máy chủ nút (node backend) đa nhân dành cho **V2Board / Xboard**, hỗ trợ đầy đủ các giao thức **VMess, VLESS (XTLS/Reality), Trojan, Shadowsocks, Hysteria1/2, TUIC, AnyTLS**.
 
